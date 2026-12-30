@@ -1,0 +1,9 @@
+torch
+torchvision
+pillow
+
+# only for training and data preparation
+numpy
+pandas
+scikit-learn
+requests

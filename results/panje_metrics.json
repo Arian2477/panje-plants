@@ -1,0 +1,29 @@
+{
+  "classes": 474,
+  "best_epoch": 14,
+  "photos": 16631,
+  "top1": 0.9010883290241116,
+  "top3": 0.9620588058445072,
+  "macro_f1": 0.8512102828908523,
+  "cat_toxic_called_non_toxic": 0.03816899460655511,
+  "dog_toxic_called_non_toxic": 0.038696537678207736,
+  "threshold": 0.5800000000000003,
+  "safe_threshold": 0.8100000000000005,
+  "safe_policy": {
+    "cat": {
+      "toxic_photos": 7231,
+      "called_non_toxic": 7,
+      "non_toxic_photos": 8667,
+      "confirmed_non_toxic": 6098
+    },
+    "dog": {
+      "toxic_photos": 7365,
+      "called_non_toxic": 7,
+      "non_toxic_photos": 8784,
+      "confirmed_non_toxic": 6179
+    }
+  },
+  "answered": 0.8451085322590344,
+  "answered_accuracy": 0.9711134827463536,
+  "quick_check": false
+}
