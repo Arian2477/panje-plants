@@ -4,6 +4,8 @@ Send a plant photo and get the most likely plant names, each with its cat and do
 
 > **Research and teaching project. Not a veterinary diagnostic tool.** "Non-toxic" means *listed as non-toxic by the source*, not *safe to eat*. If an animal has eaten a plant, contact a veterinarian or a poison control centre.
 
+**Teaching edition on Kaggle:** [openly licensed dataset](https://www.kaggle.com/datasets/aliranjbar333/plants-toxic-to-cats-dogs-aspca-linked-photos) (123,783 photos, 319 species) and [training notebook with results](https://www.kaggle.com/code/aliranjbar333/is-this-plant-toxic-to-cats-or-dogs). It uses separate data and code, so its numbers differ from the ones below.
+
 ## Use it
 
 1. Download `panje_site.zip` from [Releases](../../releases) and unpack it. It holds `panje_plants.py` and `panje_model.pt`.
